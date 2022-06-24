@@ -36,6 +36,10 @@ Python es un lenguaje de programación web de alto nivel basado en un código co
 
 ## Ruby
 Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumoto a mediados de los años noventa. Este sencillo lenguaje de programación orientado a objetos tiene una gran acojida por ofrecer una escritura dinámica y permitir reflexión sobre los objetos y las listas, sino también gracias a su recolector de basura automático. La sintaxis de Ruby es flexible. Por ejemplo, el uso de paréntesis suele ser opcional. Esto lo convierte en un lenguaje muy fácil de leer que, en muchas ocasiones, parece a simple vista un lenguaje de marcado. No obstante, Ruby ofrece una gran potencia y permite también la metaprogramación, una habilidad que los desarrolladores utilizan para generar sus propios métodos, manipular la jerarquía de herencia y modificar otras constantes del lenguaje de programación y así poder personalizarlas. Ruby es denominado como un lenguaje **“fácil de aprender, pero difícil de dominar”.**
+### Frameworks para Ruby
+**Ruby on Rails**
+
+
 # Bibliografia 
 * [https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/)
 * [(https://profile.es/blog/mejores-frameworks-python/)](https://profile.es/blog/mejores-frameworks-python/)
