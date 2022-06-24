@@ -67,3 +67,4 @@ Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumo
 * [https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/)
 * [(https://profile.es/blog/mejores-frameworks-python/)](https://profile.es/blog/mejores-frameworks-python/)
 [https://es.quish.tv/awesome-ruby-frameworks](https://es.quish.tv/awesome-ruby-frameworks)
+[https://sequel.jeremyevans.net/](https://sequel.jeremyevans.net/)
