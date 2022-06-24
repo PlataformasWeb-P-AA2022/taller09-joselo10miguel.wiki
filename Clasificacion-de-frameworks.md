@@ -1,5 +1,16 @@
 # Clasificación de frameworks de ambiente web 
+### ¿Que es un framework?
+* Un framework es una especie de esqueleto o estructura que le va a servir de base al programador para ordenar toda la información que implica desarrollar un determinado software. 
 ## Python
+### Frameworks para Python
+**DJANGO**
+* Está creado para que su manejo sea fácil y rápido, y consta de un sistema de templates y una interfaz de administración muy potentes. Ofrece formularios model-based, utiliza un ORM para asignar objetos a tablas de bases de datos y su código facilita la portabilidad entre diferentes tipos de bases de datos.
+
+**PYRAMID**
+* Las características principales de este framework de Python son la sencillez, la rapidez y la flexibilidad. En su instalación se pueden elegir los módulos que estarán activos dentro del framework, lo cual nos permite personalizarlo según de las necesidades que tengamos en cada proyecto.
+
+**FLASK**
+* Flask se ha convertido en un framework simple y ágil. Es un micro-framework, un único archivo, un grupo de módulos. En vez de partir de un esqueleto o estructura, se parte de una página en blanco y está formado por componentes que se pueden intercambiar. Aunque no ofrece grandes funcionalidades, hay extensiones para agregar ORM, validación de formularios o manejo de carga.
 ### Ventajas
 * Es lenguaje open source, lo que quiere decir que es de software libre. Podrás usarlo gratuitamente en todo momento.
 * Es multiplataforma, válido para todo tipo de sistemas y dispositivos.
