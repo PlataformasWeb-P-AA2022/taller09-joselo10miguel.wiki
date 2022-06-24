@@ -1,7 +1,9 @@
 # Clasificación de frameworks de ambiente web 
 ### ¿Que es un framework?
-* Un framework es una especie de esqueleto o estructura que le va a servir de base al programador para ordenar toda la información que implica desarrollar un determinado software. 
+* Un framework es una especie de esqueleto o estructura que le va a servir de base al programador para ordenar toda la información que implica desarrollar un determinado software. Python es también fácil de escribir porque, los bloques no están separados con caracteres especiales, sino mediante sangrías, el lenguaje es sencillo de aprender y de utilizar.
+
 ## Python
+Python es un lenguaje de programación web de alto nivel basado en un código compacto, pero con una sintaxis fácil de entender. 
 ### Frameworks para Python
 **DJANGO**
 * Está creado para que su manejo sea fácil y rápido, y consta de un sistema de templates y una interfaz de administración muy potentes. Ofrece formularios model-based, utiliza un ORM para asignar objetos a tablas de bases de datos y su código facilita la portabilidad entre diferentes tipos de bases de datos.
@@ -35,4 +37,5 @@
 ## Ruby
 
 # Bibliografia 
+* [https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/)
 * [(https://profile.es/blog/mejores-frameworks-python/)](https://profile.es/blog/mejores-frameworks-python/)
