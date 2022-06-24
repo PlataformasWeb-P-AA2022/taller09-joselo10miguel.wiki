@@ -38,8 +38,12 @@ Python es un lenguaje de programación web de alto nivel basado en un código co
 Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumoto a mediados de los años noventa. Este sencillo lenguaje de programación orientado a objetos tiene una gran acojida por ofrecer una escritura dinámica y permitir reflexión sobre los objetos y las listas, sino también gracias a su recolector de basura automático. La sintaxis de Ruby es flexible. Por ejemplo, el uso de paréntesis suele ser opcional. Esto lo convierte en un lenguaje muy fácil de leer que, en muchas ocasiones, parece a simple vista un lenguaje de marcado. No obstante, Ruby ofrece una gran potencia y permite también la metaprogramación, una habilidad que los desarrolladores utilizan para generar sus propios métodos, manipular la jerarquía de herencia y modificar otras constantes del lenguaje de programación y así poder personalizarlas. Ruby es denominado como un lenguaje **“fácil de aprender, pero difícil de dominar”.**
 ### Frameworks para Ruby
 **Ruby on Rails**
-
-
+Es considerado como uno de los mejores frameworks ruby. Fue el lenguaje principal en el desarrollo de grandes proyectos como Twitter y ayudó a que el idioma impulsara a la comunidad. A menudo denominado Rails, Ruby on Rails es un marco de desarrollo web con una estructura de control MVC.
+**Sinatra**
+Es el mejor framework ruby ​​disponible en el mercado para el desarrollo web. Sinatra es un DSL simple y fácil de usar escrito en Ruby y a menudo se usa popularmente en lugar de Ruby on Rails como marco de desarrollo web. Sinatra lleva el nombre del legendario músico Frank Sinatra y es lo suficientemente potente como para configurar una aplicación web completamente funcional con un solo archivo. 
+**Camping**
+El código fuente del marco para acampar tiene un tamaño de solo 4 KB, lo que lo convierte en el marco Ruby más ligero de Internet (con las mismas capacidades). Aparte de su tamaño, acampar también ha sido popular desde que fue escrito por un programador no identificado que desapareció en agosto de 2009. Identificado con el pseudo-nombre Why the lucky stiff, el programador ha dejado el proyecto, y desde entonces, acampar ha sido un marco de código abierto con una gran comunidad.
 # Bibliografia 
 * [https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/)
 * [(https://profile.es/blog/mejores-frameworks-python/)](https://profile.es/blog/mejores-frameworks-python/)
+[https://es.quish.tv/awesome-ruby-frameworks](https://es.quish.tv/awesome-ruby-frameworks)
